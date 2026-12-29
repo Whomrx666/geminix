@@ -2,12 +2,12 @@
 ![geminix preview](geminix.jpg)
 
 <p align="center">
-  <strong>Cyberpunk Neon Chat Bot – Powered by Gemini API</strong><br>
-  <em>"Your terminal AI companion, glowing in the dark." – Mr.X</em>
+  <strong>Cyberpunk Neon Chat Bot â€“ Powered by Gemini API</strong><br>
+  <em>"Your terminal AI companion, glowing in the dark." â€“ Mr.X</em>
 </p>
 
 ## Introduction
-GEMINIX is a stylish terminal-based AI assistant with a cyberpunk neon theme. It lets you chat interactively with a large language model, keeps conversation history, manages free quota and personal API keys, and provides automatic bot status detection on startup—all from the comfort of your terminal. Built with Python and powered by the Gemini API, GEMINIX runs smoothly on **Termux (Android)**, Linux, Windows, and macOS—**no root required**.
+GEMINIX is a stylish terminal-based AI assistant with a cyberpunk neon theme. It lets you chat interactively with a large language model, keeps conversation history, manages free quota and personal API keys, and provides automatic bot status detection on startupâ€”all from the comfort of your terminal. Built with Python and powered by the Gemini API, GEMINIX runs smoothly on **Termux (Android)**, Linux, Windows, and macOSâ€”**no root required**.
 
 ## Installation
 ```bash
@@ -24,33 +24,33 @@ $ python3 geminix.py
 ```
 
 ## Features
-- **Interactive Chat** – Talk to the AI with real-time responses and conversation memory (last 10 message pairs).
-- **Free Quota System** – 3 free chats per device using the built-in temporary API key; afterwards you must use your own Gemini API key.
-- **Own Gemini API Key Support** – Enter your own key from Google AI Studio (`gemini-2.5-flash`, up to 4096 max tokens) to chat without limits.
-- **Secure State Storage** – Usage counter and saved API key are stored privately in `~/.geminix/state.json` (mode `0600`).
-- **Bot Status Detection** – Automatically verifies the API key on startup with Retry / Continue / Quit options.
-- **Reset History** – Clear chat memory anytime from the main menu.
-- **Creator Recognition** – GEMINIX answers questions about its creator (Mr.X) automatically in both English and Indonesian.
-- **Indonesian Responses** – System prompt instructs the AI to always reply in Bahasa Indonesia.
-- **Author Info Panel** – Displays developer, website, blog, GitHub, Bot, and Market links.
-- **Cyberpunk UI** – Neon banner, double-edge panels, progress bars, and responsive layout.
-- **Rich & ANSI Fallback** – Works with or without the `rich` library.
-- **Automatic Retry** – Handles timeouts, connection errors, and HTTP 429/5xx with 3 retries and exponential backoff.
-- **Multi-Platform** – Automatically detects Termux (Android), Linux, Windows, and macOS.
-- **Easy Exit** – Press Ctrl+C anytime for a stylish goodbye.
+- **Interactive Chat** â€“ Talk to the AI with real-time responses and conversation memory (last 10 message pairs).
+- **Free Quota System** â€“ 3 free chats per device using the built-in temporary API key; afterwards you must use your own Gemini API key.
+- **Own Gemini API Key Support** â€“ Enter your own key from Google AI Studio (`gemini-2.5-flash`, up to 4096 max tokens) to chat without limits.
+- **Secure State Storage** â€“ Usage counter and saved API key are stored privately in `~/.geminix/state.json` (mode `0600`).
+- **Bot Status Detection** â€“ Automatically verifies the API key on startup with Retry / Continue / Quit options.
+- **Reset History** â€“ Clear chat memory anytime from the main menu.
+- **Creator Recognition** â€“ GEMINIX answers questions about its creator (Mr.X) automatically in both English and Indonesian.
+- **Indonesian Responses** â€“ System prompt instructs the AI to always reply in Bahasa Indonesia.
+- **Author Info Panel** â€“ Displays developer, website, blog, GitHub, Bot, and Market links.
+- **Cyberpunk UI** â€“ Neon banner, double-edge panels, progress bars, and responsive layout.
+- **Rich & ANSI Fallback** â€“ Works with or without the `rich` library.
+- **Automatic Retry** â€“ Handles timeouts, connection errors, and HTTP 429/5xx with 3 retries and exponential backoff.
+- **Multi-Platform** â€“ Automatically detects Termux (Android), Linux, Windows, and macOS.
+- **Easy Exit** â€“ Press Ctrl+C anytime for a stylish goodbye.
 
 ## Menu Options
 | #  | Option | Description |
 |----|--------|-------------|
-| 1  |  Start Chat | Enter conversation mode with the AI |
-| 2  |  Reset History | Clear chat memory |
-| 3  |  Author Info | Show developer information and links |
-| 4  |  Bot Status | View the startup API check result |
-| 5  |  Panduan API Key | Step-by-step guide to get a Gemini API key |
-| 6  |  Ubah API Key | Add, replace, or delete your own API key |
-| 7  |  About | Detailed information about the tool |
-| 8  |  Help | User guide, chat commands, and FAQ |
-| 9  |  Exit | Quit the program |
+| 1  | Start Chat | Enter conversation mode with the AI |
+| 2  | Reset History | Clear chat memory |
+| 3  | Author Info | Show developer information and links |
+| 4  | Bot Status | View the startup API check result |
+| 5  | Panduan API Key | Step-by-step guide to get a Gemini API key |
+| 6  | Ubah API Key | Add, replace, or delete your own API key |
+| 7  | About | Detailed information about the tool |
+| 8  | Help | User guide, chat commands, and FAQ |
+| 9  | Exit | Quit the program |
 
 ## In-Chat Commands
 | Command | Action |
@@ -74,12 +74,12 @@ $ python3 geminix.py
 ## Instructions
 1. **Install** the tool using the commands above.
 2. **Run** `python3 geminix.py` to start.
-3. **Wait for startup check** – GEMINIX verifies the API key once at launch. If offline, press `R` to retry, `C` to continue, or `Q` to quit.
-4. **Chat** – choose option `1` to begin a conversation. You get 3 free chats per device; once exhausted, you will be prompted to enter your own Gemini API key.
-5. **Manage key** – use option `5` for the guide and option `6` to change or delete your key.
-6. **Check status** – use option `4` to view the stored API status without making a new request.
-7. **Reset memory** – use option `2` to clear chat history.
-8. **Exit** – choose option `9` or press Ctrl+C anytime.
+3. **Wait for startup check** â€“ GEMINIX verifies the API key once at launch. If offline, press `R` to retry, `C` to continue, or `Q` to quit.
+4. **Chat** â€“ choose option `1` to begin a conversation. You get 3 free chats per device; once exhausted, you will be prompted to enter your own Gemini API key.
+5. **Manage key** â€“ use option `5` for the guide and option `6` to change or delete your key.
+6. **Check status** â€“ use option `4` to view the stored API status without making a new request.
+7. **Reset memory** â€“ use option `2` to clear chat history.
+8. **Exit** â€“ choose option `9` or press Ctrl+C anytime.
 
 ## Observation
 This tool is intended for **educational and personal use only**. The built-in temporary API key is provided for limited demonstration (3 free chats per device); replace it with your own Gemini API key for continued use. The author is not responsible for any misuse, API abuse, quota exhaustion, or consequences arising from the use of this tool.
