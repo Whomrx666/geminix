@@ -42,15 +42,15 @@ $ python3 geminix.py
 ## Menu Options
 | #  | Option | Description |
 |----|--------|-------------|
-| 1  | Start Chat | Enter conversation mode with the AI |
-| 2  | Reset History | Clear chat memory |
-| 3  | Author Info | Show developer information and links |
-| 4  | Bot Status | View the startup API check result |
-| 5  | Panduan API Key | Step-by-step guide to get a Gemini API key |
-| 6  | Ubah API Key | Add, replace, or delete your own API key |
-| 7  | About | Detailed information about the tool |
-| 8  | Help | User guide, chat commands, and FAQ |
-| 9  | Exit | Quit the program |
+| 1  | Start Chat | Enter conversation mode with the AI |
+| 2  | Reset History | Clear chat memory |
+| 3  | Author Info | Show developer information and links |
+| 4  | Bot Status | View the startup API check result |
+| 5  | Panduan API Key | Step-by-step guide to get a Gemini API key |
+| 6  | Ubah API Key | Add, replace, or delete your own API key |
+| 7  | About | Detailed information about the tool |
+| 8  | Help | User guide, chat commands, and FAQ |
+| 9  | Exit | Quit the program |
 
 ## In-Chat Commands
 | Command | Action |
